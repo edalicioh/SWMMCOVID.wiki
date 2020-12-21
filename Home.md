@@ -1,5 +1,5 @@
 
-<p align="center"><a href="http://www.camboriu.ifc.edu.br/" target="_blank"><img src="./public/img/logoIFC.png" width="400"></a></p>
+<p align="center"><a href="http://www.camboriu.ifc.edu.br/" target="_blank"><img src="https://raw.githubusercontent.com/edalicioh/SWMMCOVID/master/public/img/logoIFC.png" width="400"></a></p>
 
 
 
