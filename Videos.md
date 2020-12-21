@@ -1,5 +1,3 @@
-## Videos
-
 ### Área de acesso público
 ##### Mapa com informações divididas por bairro
 <p>
