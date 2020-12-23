@@ -6,7 +6,7 @@
     </a>
 </p>
 
-##### Gráfico informatifo da cidade
+##### Gráfico informativo da cidade
 <p>
     <a href="http://www.camboriu.ifc.edu.br/" target="_blank">
     <img src="video/grafico.gif" width="900">
